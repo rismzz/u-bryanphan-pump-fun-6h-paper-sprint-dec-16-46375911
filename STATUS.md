@@ -65,7 +65,19 @@ stdlib kompatibel).
   https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911,
   topics growth + makefun.
 - Bundle: ~/workspace/makefun/entries/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911-bundle.tar.gz
-- Kit check: lihat baris berikut setelah bundle.
+  (132296 byte, sha256 87d3b5a7b9bfa2e9e0b4d30e3998a47420cf15a745425a73dcf362e108523484;
+  --parent-session main chat DITOLAK kit — koordinator bukan spawn
+  main chat — jadi pola remedy: --no-discover --session builder
+  202e59de-e5e9-46ee-bddf-ed7a38e3b0ad --prompt-origin other
+  --prompt-via "main Muse chat (scheduled makefun-bounty-watch
+  coordinator)" --prompt-file --harness muse-app --provider meta
+  --model muse-spark-1.3 --effort default --mcp none
+  --system-prompt uploaded; 0 usage rows).
+- Kit check @1d4b14d9: 15 passed, 1 failed, 4 skipped, 5 at submission.
+  FAIL hanya thinking_priced (0 usage rows — agen utama re-bundle
+  --muse-usage). Pass termasuk transcripts_run_record,
+  thinking_reproduces 83.6% (200/239), thinking_revised,
+  thinking_own_work, repo_readme, license_osi, entrypoint.
 
 ## Status
 
