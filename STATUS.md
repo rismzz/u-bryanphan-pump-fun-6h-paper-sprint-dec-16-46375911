@@ -58,9 +58,14 @@ stdlib kompatibel).
 
 ## Repo / bundle
 
-- Commit SHA final: PENDING
-- Bundle: PENDING
-- Kit check: PENDING
+- Commit kode: be2f041a47e3ea67843f498df5aa46b593db9013 (7 file,
+  tanpa kit/ — git ls-files terverifikasi). Repo publik:
+  https://github.com/rismzz/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911
+  About terverifikasi via gh repo view: description terisi, homepage
+  https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911,
+  topics growth + makefun.
+- Bundle: ~/workspace/makefun/entries/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911-bundle.tar.gz
+- Kit check: lihat baris berikut setelah bundle.
 
 ## Status
 
